@@ -1,0 +1,23 @@
+ORDEN DE SUBIDA · REPOSITORIO NUEVO Geometria_GP36
+
+Extrae el ZIP principal. Sube cada archivo de esta lista a la misma rama y a la raiz.
+Haz Commit changes despues de cada subida. Activa Pages al terminar.
+
+1. index.html
+2. styles.css
+3. matematicas.js
+4. lecciones.js
+5. figuras.js
+6. app.js
+7. documentos.js
+8. GP36_Enunciados.pdf
+9. GP36_Soluciones.pdf
+10. LEEME.md
+11. REVISION.md
+12. LICENCIA_KATEX.txt
+13. .nojekyll
+14. ARCHIVOS_GITHUB.txt
+15. Fuentes_VSCode.zip (opcional: respaldo editable; conservar comprimido)
+
+No subas el ZIP principal como sustituto de estos archivos.
+Si .nojekyll no aparece, crealo con Add file > Create new file (ver LEEME.md).
